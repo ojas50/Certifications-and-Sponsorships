@@ -7,6 +7,7 @@
 Maintained by **Ojas Khodaskar** · MIT World Peace University, Pune
 
 ![Python](https://img.shields.io/badge/Python-NASSCOM%20Certified-3776AB?logo=python&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%20Certified-Student%20K12-4285F4)
 ![Claude Academy](https://img.shields.io/badge/Claude%20Academy-Badge-D97757)
 ![ICPC](https://img.shields.io/badge/ICPC%20India-2026-1F2A44)
 ![Internship](https://img.shields.io/badge/Internship-Rootkit%20Consultancy-2A4B8D)
@@ -30,6 +31,7 @@ This repository keeps the **original PDF evidence** behind every credential I li
 | Certification | Issuer | Issued | Score / Credential ID | Document |
 |---|---|---|---|---|
 | **Python Fundamentals** | NASSCOM (FutureSkills) | 19 Nov 2026 | **85 / 100** · ID `FSP/2026/11/10530605` | [Certificate](Nasscom%20Python%20Certificate.pdf) |
+| **Gemini Certified Student (K12)** — Google AI in education | Google for Education | 5 Dec 2026 | Valid through 5 Dec 2029 | [Certificate](Google%20for%20Education.pdf) |
 
 ---
 
@@ -64,6 +66,7 @@ This repository keeps the **original PDF evidence** behind every credential I li
 
 ```
 Certifications-and-Sponsorships/
+├── Google for Education.pdf
 ├── ICPC India Preliminary 2026 Concluded — Results & Next Steps.pdf
 ├── Nasscom Python Certificate.pdf
 ├── Pixathon 2026 Certificate - Ojas Khodaskar.pdf
@@ -81,6 +84,7 @@ Filenames are preserved as issued or uploaded so they stay easy to match against
 ## Verification
 
 - **NASSCOM** — validate certificate ID `FSP/2026/11/10530605` with NASSCOM FutureSkills.
+- **Google for Education** — the Gemini Certified Student (K12) credential is issued to Ojas Khodaskar and valid from 5 Dec 2026 through 5 Dec 2029.
 - **Claude Academy** — verify the badges at [academy.claude.com/verify/f9bdbabf7e5a786465dc11915c5a5013](https://academy.claude.com/verify/f9bdbabf7e5a786465dc11915c5a5013) (Human-Agent Teams) and [academy.claude.com/verify/507ec39bfd3d2dd80cc88a0577f6915f](https://academy.claude.com/verify/507ec39bfd3d2dd80cc88a0577f6915f) (AI Capabilities & Limitations).
 - **ICPC India** — participation confirmation was sent from `icpc@indiaicpc.in`; results are published at [indiaicpc.in](https://indiaicpc.in).
 - **Rootkit Consultancy** — the offer was issued directly by the company; contact details are in the letter.
